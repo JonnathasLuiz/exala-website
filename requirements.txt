@@ -1,0 +1,2 @@
+# Este projeto utiliza a biblioteca padrão do Python (http.server, argparse, os).
+# Nenhuma dependência externa adicional é necessária.
